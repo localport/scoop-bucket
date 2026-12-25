@@ -1,12 +1,13 @@
 {
-    "version": "0.9.0",
+    "version": "0.10.0",
     "description": "Secure tunnels and identity-based remote access to devices",
     "homepage": "https://localport.io",
     "license": "Apache-2.0",
+    "notes": "Scoop installs the localport command for your account. To run a fleet device as a Windows service, see https://localport.io/docs/installation",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/localport/agent/releases/download/v0.9.0/localport-windows-amd64.exe#/localport.exe",
-            "hash": "495f172fdc8fcf234d774bb40dc1247db91a478b7ebcf4fb2bb2fef335aff1a0"
+            "url": "https://github.com/localport/agent/releases/download/v0.10.0/localport-windows-amd64.zip",
+            "hash": "43aeb649a05a8e2b0127f841a8d69a28727db97f880cc9c0d796362d17fb2af5"
         }
     },
     "bin": "localport.exe",
@@ -14,7 +15,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/localport/agent/releases/download/v$version/localport-windows-amd64.exe#/localport.exe"
+                "url": "https://github.com/localport/agent/releases/download/v$version/localport-windows-amd64.zip"
             }
         },
         "hash": {
